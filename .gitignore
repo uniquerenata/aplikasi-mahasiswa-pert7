@@ -1,0 +1,5 @@
+/target/
+nbprohect/private/
+*.class
+.DS_Store
+*.log
